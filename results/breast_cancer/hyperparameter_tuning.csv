@@ -1,0 +1,3 @@
+Model,Best Parameters,Best CV F1-score
+KNN,{'classifier__n_neighbors': 9},0.9516796109947997
+Parzen,{'classifier__bandwidth': 1.0},0.9480523518769788
