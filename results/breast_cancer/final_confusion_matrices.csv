@@ -1,0 +1,5 @@
+Model,TN,FP,FN,TP
+Nearest Mean,70,2,5,37
+Gaussian Naive Bayes,68,4,4,38
+KNN (Optimized),72,0,3,39
+Parzen (Optimized),71,1,4,38
