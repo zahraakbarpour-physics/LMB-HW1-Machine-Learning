@@ -1,0 +1,2 @@
+classifier,feature_selector,mean_macro_f1,std_macro_f1,n_subjects
+LDA,Mutual Information,0.3694670870052517,0.06420900834066003,13

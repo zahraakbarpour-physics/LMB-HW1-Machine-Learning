@@ -1,0 +1,3 @@
+subject,reason
+17,Subject 17 does not have enough trials for stratified 3-fold CV. class 0: 1 trials. At least 3 are required for every class.
+31,Subject 31 does not have enough trials for stratified 3-fold CV. class 0: 1 trials. At least 3 are required for every class.

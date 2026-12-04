@@ -23,3 +23,19 @@ Thumbs.db
 # Data and temporary files
 *.tmp
 *.log
+
+# Raw datasets (not committed)
+data/
+!data/README.md
+
+# EEG raw data formats
+*.mat
+*.eeg
+*.vhdr
+*.vmrk
+*.gdf
+*.bdf
+*.set
+
+# Temporary and local inspection files
+inspect_singlem.py

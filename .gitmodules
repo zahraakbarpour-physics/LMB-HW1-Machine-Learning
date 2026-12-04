@@ -1,0 +1,3 @@
+[submodule "external/SingLEM"]
+	path = external/SingLEM
+	url = https://github.com/ttlabtuat/SingLEM.git

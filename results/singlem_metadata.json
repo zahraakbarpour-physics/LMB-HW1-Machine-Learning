@@ -1,0 +1,17 @@
+{
+    "model": "SingLEM",
+    "checkpoint": "singlem_downstream_excluded.pt",
+    "device": "cpu",
+    "source_sampling_rate_hz": 500,
+    "target_sampling_rate_hz": 128,
+    "input_scale": 0.01,
+    "input_unit": "microvolt",
+    "token_length": 128,
+    "token_stride": 96,
+    "embedding_dimension_per_channel": 16,
+    "tokens_per_channel": 6,
+    "aggregation": "mean across tokens",
+    "final_feature_dimension": 32,
+    "number_of_segments": 945,
+    "feature_file": "results\\singlem_features.csv"
+}

@@ -1,0 +1,2 @@
+classifier,feature_selector,mean_macro_f1,std_macro_f1,n_subjects
+SVM,Mutual Information,0.3491609898160975,0.08683863897104778,13
